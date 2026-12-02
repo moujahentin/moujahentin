@@ -1,4 +1,40 @@
-<div class="hero">
- <center> <h1>Welcome to my Warehouse</h1>
-  <h2>Enjoy the radio while exploring!</h2></center>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Dimitrios Manos</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .portfolio-home { width: min(900px, calc(100% - 32px)); margin: 20px auto; color: #302619; line-height: 1.6; }
+    .portfolio-home h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 0 0 10px; }
+    .portfolio-home h2 { font-size: 1.25rem; margin: 0 0 8px; }
+    .intro, .featured { background: #fffaf3; border-radius: 12px; padding: 22px; margin-bottom: 16px; }
+    .portfolio-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .portfolio-links a, .featured a { color: #744300; font-weight: 600; }
+    .label { font-size: .8rem; font-weight: bold; text-transform: uppercase; letter-spacing: .08em; color: #744300; }
+  </style>
+</head>
+<body>
+  <main class="portfolio-home">
+    <section class="intro">
+      <p class="label">Professional portfolio</p>
+      <h1>Building, securing and maintaining real systems</h1>
+      <p>I am transitioning into IT infrastructure and system administration, with practical experience from industrial deployments, a self-hosted lab and software projects. My interests span Linux, networking, cybersecurity, automation and local AI infrastructure.</p>
+      <p>My professional background includes six years in recycling operations, experience with business software and a degree in Accounting &amp; Finance.</p>
+      <div class="portfolio-links">
+        <a href="projects.html">Explore projects</a>
+        <a href="about.html">Technical skills</a>
+        <a href="https://github.com/moujahentin" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/dimitrios-manos-43884a286/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+    <section class="featured">
+      <p class="label">Featured case study &middot; November 2026</p>
+      <h2>Industrial Control Center</h2>
+      <p>A deployed Linux-based system for private remote access, CCTV recording, service monitoring, automated health checks and backup routines in a real industrial environment.</p>
+      <a href="https://github.com/moujahentin/industrial-control-center" target="_blank" rel="noopener noreferrer">Read the technical case study &rarr;</a>
+    </section>
+  </main>
+</body>
+</html>
