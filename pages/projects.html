@@ -1,149 +1,69 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Dimitrios Manos — hands-on IT infrastructure, cybersecurity, automation and AI portfolio."><title>Projects & Infrastructure | Dimitrios Manos</title><link rel="stylesheet" href="../style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-809CWYMJ2G"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-809CWYMJ2G');</script><style>
-    :root { color-scheme: dark; --bg:#101722; --panel:#192332; --line:#334052; --text:#f2f5fa; --muted:#b9c5d5; --accent:#ffc478; --green:#9ee3b8; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    main { max-width:1180px; margin:auto; padding:clamp(20px,4vw,48px); }
-    h1,h2,h3,p { margin-top:0; }
-    h1 { font-size:clamp(2rem,4.5vw,3.3rem); line-height:1.12; letter-spacing:-.045em; margin-bottom:12px; }
-    h2 { font-size:clamp(1.45rem,3vw,2rem); line-height:1.2; letter-spacing:-.025em; margin-bottom:10px; }
-    h3 { font-size:1.25rem; line-height:1.3; margin-bottom:10px; }
-    p { color:var(--muted); margin-bottom:14px; }
-    a { color:var(--accent); text-underline-offset:3px; }
-    a:focus-visible, summary:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
-    .eyebrow { color:var(--accent); font-size:.75rem; font-weight:750; text-transform:uppercase; letter-spacing:.14em; margin-bottom:10px; }
-    .intro { max-width:780px; margin-bottom:26px; }
-    .intro p { font-size:1.05rem; }
-    .nav { display:flex; flex-wrap:wrap; gap:9px; margin-top:20px; }
-    .nav a,.button { display:inline-flex; align-items:center; gap:7px; padding:8px 14px; border:1px solid var(--line); border-radius:8px; text-decoration:none; font-weight:650; }
-    .nav a:hover,.button:hover { border-color:var(--accent); }
-    .feature { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); align-items:center; gap:clamp(18px,3vw,32px); padding:clamp(18px,3vw,30px); background:linear-gradient(135deg,#202c3c,#17202d); border:1px solid #536275; border-radius:18px; }
-    .feature figure { margin:0; min-width:0; }
-    .feature img,.card img { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:10px; }
-    figcaption { color:var(--muted); font-size:.78rem; margin-top:8px; }
-    .status { display:inline-flex; align-items:center; gap:7px; padding:4px 10px; border:1px solid #416c58; border-radius:999px; color:var(--green); background:#19372d; font-size:.72rem; font-weight:700; letter-spacing:.04em; margin-bottom:14px; }
-    .status::before { content:""; width:7px; height:7px; border-radius:50%; background:currentColor; }
-    .status.lab { background:#283647; border-color:#4b617a; color:#c1d9ff; }
-    .status.study { background:#3a3023; border-color:#725938; color:#ffd497; }
-    .facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin:18px 0; }
-    .fact { padding:10px; border:1px solid var(--line); border-radius:9px; background:#131d2a; }
-    .fact strong { display:block; font-size:1.12rem; color:var(--text); }
-    .fact span { display:block; font-size:.72rem; color:var(--muted); }
-    .tags { display:flex; flex-wrap:wrap; gap:6px; list-style:none; padding:0; margin:14px 0 18px; }
-    .tags li { border:1px solid var(--line); border-radius:6px; padding:3px 8px; font-size:.75rem; color:#d5dfed; background:#141e2b; }
-    .actions { display:flex; flex-wrap:wrap; gap:9px; }
-    .button.primary { background:var(--accent); border-color:var(--accent); color:#241a10; }
-    .button.primary:hover { background:#ffdaaa; }
-    .section { margin-top:38px; scroll-margin-top:16px; }
-    .section-head { margin-bottom:16px; }
-    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-    .card { display:flex; flex-direction:column; min-width:0; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; }
-    .card:hover { border-color:#65768d; }
-    .card .status { align-self:flex-start; }
-    .card .tags { margin-top:auto; padding-top:5px; }
-    .card .link { font-weight:650; align-self:flex-start; }
-    .card .detail { font-size:.85rem; margin-bottom:12px; }
-    .archive { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-    .archive a { display:block; padding:16px; background:var(--panel); border:1px solid var(--line); border-radius:10px; text-decoration:none; }
-    .archive a:hover { border-color:var(--accent); }
-    .archive strong { display:block; margin-bottom:5px; }
-    .archive span { display:block; color:var(--muted); font-size:.85rem; }
-    .footer { margin-top:30px; border-top:1px solid var(--line); padding-top:18px; font-size:.82rem; }
-    @media(max-width:800px){ .feature,.grid { grid-template-columns:1fr; } .archive { grid-template-columns:1fr; } }
-    @media(max-width:380px){ .facts { grid-template-columns:1fr; } .card { padding:16px; } }
-  </style></head><body class="portfolio-page"><header class="site-header"><nav class="site-nav" aria-label="Main navigation"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">DM</span>Dimitrios Manos</a><div class="site-links"><a href="../index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a><a href="cv.html">CV</a><a href="iek.html">Education</a><a href="llama.html">AI Lab</a><a href="contact.html">Contact</a></div></nav></header><main>
-  <header class="intro">
-    <p class="eyebrow">Portfolio / Selected work</p>
-    <h1>Projects &amp; infrastructure</h1>
-    <p>Real deployments, self-hosted systems, security experiments and software architecture. A practical record of building, operating and improving technology.</p>
-    <nav class="nav" aria-label="Project sections">
-      <a href="#featured">Featured deployment</a>
-      <a href="#technical">Technical projects</a>
-      <a href="#archive">More projects</a>
-    </nav>
-  </header>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moujahentin's Warehouse</title>
+    <link rel="stylesheet" href="../style.css" />
+    <script type="module" src="../script.js"></script>
+        <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-809CWYMJ2G"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-809CWYMJ2G');
+    </script>
 
-  <section id="featured" aria-labelledby="featured-title">
-    <article class="feature">
-      <div>
-        <p class="eyebrow">01 / Featured project</p>
-        <span class="status">Deployed &middot; November 2026</span>
-        <h2 id="featured-title">Industrial Control Center</h2>
-        <p>Linux-based infrastructure for a real industrial facility, bringing private remote access, CCTV recording, server monitoring and operational diagnostics into a single control center.</p>
-        <div class="facts">
-          <div class="fact"><strong>8</strong><span>CCTV channels</span></div>
-          <div class="fact"><strong>14 days</strong><span>Recording retention</span></div>
-          <div class="fact"><strong>24/7</strong><span>Recording design</span></div>
-        </div>
-        <p class="detail">Includes automated health checks, scheduled backup routines, least-privilege services and documented recovery procedures. Independent backups and full recovery testing remain future improvements.</p>
-        <ul class="tags" aria-label="Technologies"><li>Ubuntu Server</li><li>Python</li><li>Tailscale</li><li>MediaMTX</li><li>systemd</li><li>Uptime Kuma</li><li>Restic</li></ul>
-        <div class="actions">
-          <a class="button primary" href="https://github.com/moujahentin/industrial-control-center" target="_blank" rel="noopener noreferrer">Case study &rarr;</a>
-          <a class="button" href="https://github.com/moujahentin/industrial-control-center/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture &nearr;</a>
-        </div>
-      </div>
-      <figure>
-        <a href="https://raw.githubusercontent.com/moujahentin/industrial-control-center/main/screenshots/dashboard.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/moujahentin/industrial-control-center/main/screenshots/dashboard.png" alt="Chatzis Control Center dashboard with cameras, server, network and diagnostics modules"></a>
-        <figcaption>Actual production interface, published with permission. Select the image to enlarge.</figcaption>
-      </figure>
-    </article>
-  </section>
-
-  <section class="section" id="technical" aria-labelledby="technical-title">
-    <div class="section-head"><p class="eyebrow">02 / Technical portfolio</p><h2 id="technical-title">Systems, security &amp; development</h2></div>
-    <div class="grid">
-      <article class="card">
-        <span class="status study">Architecture case study</span>
-        <h3>Multi-Tenant SaaS Architecture</h3>
-        <p>Multi-service platform for organizations, with shared authentication, role-based access, tenant boundaries and separation between internal management and public sites.</p>
-        <ul class="tags" aria-label="Technologies"><li>JWT</li><li>RBAC</li><li>REST API</li><li>Multi-tenancy</li></ul>
-        <a class="link" href="https://github.com/moujahentin/multi-tenant-saas-case-study" target="_blank" rel="noopener noreferrer">Explore the architecture &rarr;</a>
-      </article>
-      <article class="card">
-        <span class="status lab">Active homelab</span>
-        <h3>Cybersecurity &amp; Linux Homelab</h3>
-        <p>Authorized network security testing, Linux service hosting, DNS filtering, service monitoring and encrypted off-site backup workflows on resource-constrained hardware.</p>
-        <ul class="tags" aria-label="Technologies"><li>Kali Linux</li><li>Nmap</li><li>Samba</li><li>AdGuard</li><li>Uptime Kuma</li><li>rclone</li></ul>
-        <a class="link" href="https://github.com/moujahentin/home-lab-security-testing" target="_blank" rel="noopener noreferrer">View documented experiments &rarr;</a>
-      </article>
-      <article class="card">
-        <span class="status lab">Ongoing lab project</span>
-        <h3>Self-Hosted AI Infrastructure</h3>
-        <p>Local LLM inference environment on Linux using multiple AMD GPUs, model quantization, GPU offloading and API-based integration. Includes performance and hardware troubleshooting.</p>
-        <p class="detail">Public technical case study not yet available.</p>
-        <ul class="tags" aria-label="Technologies"><li>Ollama</li><li>Linux</li><li>AMD GPUs</li><li>LLM APIs</li></ul>
-      </article>
-      <article class="card">
-        <span class="status lab">Development projects</span>
-        <h3>Automation &amp; AI Bots</h3>
-        <p>Python-based assistants, service automation, API integrations and Linux deployments. Practical work with background processes and monitoring.</p>
-        <ul class="tags" aria-label="Technologies"><li>Python</li><li>systemd</li><li>REST APIs</li><li>Automation</li></ul>
-        <a class="link" href="https://github.com/moujahentin/personalProjects" target="_blank" rel="noopener noreferrer">Explore public automation tools &rarr;</a>
-      </article>
-      <article class="card">
-        <span class="status study">Commercial website</span>
-        <h3>Kleidaras Volos</h3>
-        <p>Professional website for a locksmith business based in Volos.</p>
-        <ul class="tags" aria-label="Technologies"><li>Web development</li><li>Business website</li></ul>
-        <a class="link" href="https://www.kleidaras-volos.gr/" target="_blank" rel="noopener noreferrer">Visit website &nearr;</a>
-      </article>
-      <article class="card">
-        <span class="status lab">Personal tools</span>
-        <h3>Desktop &amp; Vision Automation</h3>
-        <p>A collection of Python experiments including an auto-clicker CLI, a random winner selection GUI and a vision-based desktop helper.</p>
-        <ul class="tags" aria-label="Technologies"><li>Python</li><li>OpenCV</li><li>Tkinter</li></ul>
-        <a class="link" href="https://github.com/moujahentin/personalProjects" target="_blank" rel="noopener noreferrer">Browse source projects &rarr;</a>
-      </article>
+  </head>
+  <body>
+    <header>
+      <div id="scrolltop"></div>
+    </header>
+    
+   
+    
+    <div align="center">
+      <h2>Roadmap.sh projects</h2>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <div id="readme-roadmap"></div>
+    
+    <script>
+    fetch('https://raw.githubusercontent.com/moujahentin/roadmap.sh/refs/heads/main/README.md')
+      .then(response => response.text())
+      .then(text => {
+        document.getElementById('readme-roadmap').innerHTML = marked.parse(text);
+      });
+    </script>
     </div>
-  </section>
-
-  <section class="section" id="archive" aria-labelledby="archive-title">
-    <div class="section-head"><p class="eyebrow">03 / Project archive</p><h2 id="archive-title">Keep exploring</h2><p>Earlier learning exercises, personal experiments and public repositories.</p></div>
-    <div class="archive">
-      <a href="https://github.com/moujahentin/roadmap.sh" target="_blank" rel="noopener noreferrer"><strong>Roadmap.sh projects &nearr;</strong><span>Learning exercises and development practice.</span></a>
-      <a href="https://github.com/moujahentin/personalProjects" target="_blank" rel="noopener noreferrer"><strong>Personal projects &nearr;</strong><span>Scripts, utilities and desktop experiments.</span></a>
-      <a href="https://github.com/moujahentin?tab=repositories" target="_blank" rel="noopener noreferrer"><strong>GitHub repositories &nearr;</strong><span>Browse all publicly available work.</span></a>
+       <div align="center">
+      <h2>Personal projects</h2>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <div id="readme-personal"></div>
+    
+    <script>
+    fetch('https://raw.githubusercontent.com/moujahentin/personalProjects/refs/heads/main/README.md')
+      .then(response => response.text())
+      .then(text => {
+        document.getElementById('readme-personal').innerHTML = marked.parse(text);
+      });
+    </script>
     </div>
-  </section>
-  <p class="footer">Production credentials, private network details and customer data are excluded from public case studies. Lab projects are identified separately from deployed systems.</p>
-</main><footer class="site-footer"><span>Dimitrios Manos &middot; IT infrastructure &amp; cybersecurity</span><span><a href="https://github.com/moujahentin" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/dimitrios-manos-43884a286/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="contact.html">Contact</a></span></footer></body></html>
+    <div align="center">
+  <h2>Commercial Projects</h2>
+
+  <div class="project-card">
+    <h3>Kleidaras Volos</h3>
+    <p>Professional website for a locksmith business based in Volos.</p>
+    <a href="https://www.kleidaras-volos.gr/" target="_blank">
+      Visit website
+    </a>
+  </div>
+</div>
+
+  </body>
+</html>
+
