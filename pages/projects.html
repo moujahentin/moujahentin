@@ -1,11 +1,11 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8"/>
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Moujahentin's Warehouse</title>
+    <title>Projects | Dimitrios Manos</title>
     <link rel="stylesheet" href="../style.css" />
     <script type="module" src="../script.js"></script>
         <!-- Google tag (gtag.js) -->
@@ -23,6 +23,51 @@
     <header>
       <div id="scrolltop"></div>
     </header>
+
+    <style>
+      .featured-projects { width: min(1000px, calc(100% - 32px)); margin: 20px auto; color: #302619; }
+      .featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; }
+      .featured-card { background: #fffaf3; border-radius: 12px; padding: 20px; line-height: 1.55; }
+      .featured-card h3 { margin-top: 0; }
+      .featured-card a { color: #744300; font-weight: 600; }
+      .featured-card img { width: 100%; height: auto; border-radius: 8px; display: block; margin: 12px 0; }
+      .featured-card .stack { font-size: .85rem; color: #614b36; }
+    </style>
+    <section class="featured-projects">
+      <h2>Featured Technical Projects</h2>
+      <div class="featured-grid">
+        <article class="featured-card">
+          <h3>Industrial Control Center</h3>
+          <p>Deployed industrial IT infrastructure with secure remote access, eight-channel CCTV recording, health monitoring and scheduled backups.</p>
+          <img src="https://raw.githubusercontent.com/moujahentin/industrial-control-center/main/screenshots/dashboard.png" alt="Industrial Control Center production dashboard, published with permission" loading="lazy">
+          <p class="stack">Ubuntu Server &middot; Python &middot; Tailscale &middot; MediaMTX &middot; systemd &middot; Uptime Kuma &middot; Restic</p>
+          <a href="https://github.com/moujahentin/industrial-control-center" target="_blank" rel="noopener noreferrer">View case study &rarr;</a>
+        </article>
+        <article class="featured-card">
+          <h3>Multi-Tenant SaaS Architecture</h3>
+          <p>Architecture case study covering authentication, role-based access, tenant separation and service integration.</p>
+          <p class="stack">FastAPI &middot; PostgreSQL &middot; Docker &middot; RBAC</p>
+          <a href="https://github.com/moujahentin/multi-tenant-saas-case-study" target="_blank" rel="noopener noreferrer">View case study &rarr;</a>
+        </article>
+        <article class="featured-card">
+          <h3>Cybersecurity Home Lab</h3>
+          <p>Controlled lab environment for network discovery, packet analysis, service enumeration and security experimentation.</p>
+          <p class="stack">Kali Linux &middot; Nmap &middot; Samba &middot; Tailscale</p>
+          <a href="https://github.com/moujahentin/home-lab-security-testing" target="_blank" rel="noopener noreferrer">View project &rarr;</a>
+        </article>
+        <article class="featured-card">
+          <h3>Self-Hosted AI Infrastructure</h3>
+          <p>Personal Linux inference environment with multiple AMD GPUs, Ollama, model offloading and API-based integration. Ongoing lab project.</p>
+          <p class="stack">Linux &middot; Ollama &middot; AMD GPUs &middot; LLM APIs</p>
+        </article>
+        <article class="featured-card">
+          <h3>Automation &amp; AI Bots</h3>
+          <p>Python-based assistants and bots, deployed as Linux services with monitoring and automated workflows.</p>
+          <p class="stack">Python &middot; systemd &middot; API integration</p>
+        </article>
+      </div>
+    </section>
+
     
    
     
