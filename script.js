@@ -40,7 +40,6 @@ if(dropbtn) {
 async function loadLessons() {
   try {
     const semPromise = await fetch("../lessons.json");
-    if (!semPromise.ok) throw new Error("Course archive unavailable");
     const sems = await semPromise.json();
 
     const template = document.querySelector("#lessons-card");
@@ -102,8 +101,6 @@ async function loadLessons() {
 
   } catch (error) {
     console.error("Failed to load lessons.json:", error);
-    const status = document.getElementById("lesson-status");
-    if (status) status.textContent = "Course list unavailable. Use the GitHub archive link above.";
   }
 }
 
