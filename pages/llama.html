@@ -1,2 +1,136 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Dimitrios Manos — hands-on IT infrastructure, cybersecurity, automation and AI portfolio."><title>Self-hosted AI Lab | Dimitrios Manos</title><link rel="stylesheet" href="../style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-809CWYMJ2G"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-809CWYMJ2G');</script></head><body class="portfolio-page"><header class="site-header"><nav class="site-nav" aria-label="Main navigation"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">DM</span>Dimitrios Manos</a><div class="site-links"><a href="../index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="cv.html">CV</a><a href="iek.html">Education</a><a href="llama.html" aria-current="page">AI Lab</a><a href="contact.html">Contact</a></div></nav></header><main class="site-main"><p class="site-kicker">Technical lab / Ongoing project</p><h1>Self-hosted AI infrastructure</h1><p class="site-lead">Local inference and application integration on Linux using Ollama and multiple AMD GPUs.</p><div class="site-grid site-section"><article class="site-panel"><h3>Infrastructure</h3><p>Multi-GPU inference, model quantization, GPU offloading and hardware troubleshooting.</p><ul class="site-tags"><li>Linux</li><li>Ollama</li><li>AMD GPUs</li><li>Local inference</li></ul></article><article class="site-panel"><h3>Applications</h3><p>AI-powered assistants, API integrations and experimental coding workflows.</p><ul class="site-tags"><li>Python</li><li>LLM APIs</li><li>Automation</li></ul></article></div><section class="site-section site-panel"><h2>Interactive assistant</h2><p class="site-note">The public demo is currently disabled. A secure server-side authentication design is required before re-enabling public access.</p><a class="site-button" href="projects.html">Explore technical projects &rarr;</a></section></main><footer class="site-footer"><span>Dimitrios Manos &middot; IT infrastructure &amp; cybersecurity</span><span><a href="https://github.com/moujahentin" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/dimitrios-manos-43884a286/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="contact.html">Contact</a></span></footer></body></html>
+<html>
+<head>
+  <title>LLM Page</title>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-809CWYMJ2G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-809CWYMJ2G');
+</script>
+
+</head>
+<body>
+  <div id="ai-description" style="
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+  font-family: system-ui, sans-serif;
+">
+  <h2 style="margin-top: 0;">AI Code Assistant</h2>
+
+  <p>This is a local AI coding assistant running directly on my laptop. 
+  I use it to speed up development, debug issues, and experiment with ideas. 
+  You can type a question or paste some code, and it will respond like a smart programming helper.</p>
+  *if not working, probably my laptop is off :) </p>
+</div>
+  <textarea id="input" placeholder="Ask your question here…"></textarea>
+  <button onclick="sendPrompt()">Send</button> <!-- Button now calls sendPrompt() -->
+  <pre id="response"></pre>
+<style>
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 800px;
+  margin: auto;
+  padding: 1rem;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box; 
+  min-height: 120px;
+}
+
+#response {
+  white-space: pre-wrap;      /* Σπάει γραμμές */
+  word-wrap: break-word;      /* Σπάει μεγάλες λέξεις */
+  overflow-wrap: break-word;
+  max-height: 60vh;           /* Δεν ξεφεύγει στο ύψος */
+  overflow-y: auto;           /* Scroll αν χρειαστεί */
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+</style>
+
+  <script>
+    const ENDPOINT = "https://margy-unconceptual-catabolically.ngrok-free.dev";
+    const API_KEY = "WIN_TEST_SECRET";
+
+    async function sendPrompt() { // Corrected function name
+      const inputElement = document.getElementById('input');
+      const outputElement = document.getElementById('response');
+const prompt = inputElement.value.trim();
+if (!prompt) return;
+
+inputElement.value = ""; // καθάρισε το textarea
+
+      outputElement.textContent = "Sending request...";
+
+      try {
+        // Key change: Make request to /api/llm endpoint
+        const res = await fetch(`${ENDPOINT}/api/llm`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-api-key": API_KEY
+          },
+          // Key change: Send only the 'prompt', not the full Ollama structure
+          body: JSON.stringify({ prompt })
+        });
+
+        if (!res.ok) {
+          throw new Error(`HTTP error! status: ${res.status}`);
+        }
+
+        const data = await res.json();
+        // Display the LLM's response. The structure depends on what Ollama returns.
+        typeText(data.response || JSON.stringify(data, null, 2));
+
+
+      } catch (error) {
+        outputElement.textContent = `Error: ${error.message}`;
+        console.error('Fetch error:', error);
+      }
+    }
+    const inputElement = document.getElementById("input");
+
+inputElement.addEventListener("keydown", function (e) {
+  if (e.key === "Enter" && !e.shiftKey) {
+    e.preventDefault();       // Μην μπει νέα γραμμή
+    sendPrompt();             // Στείλε
+  }
+});
+        function typeText(text) {
+  const outputElement = document.getElementById("response");
+  outputElement.textContent = "";
+
+  let i = 0;
+  const speed = 20;
+
+  const interval = setInterval(() => {
+    outputElement.textContent += text.charAt(i);
+    outputElement.scrollTop = outputElement.scrollHeight;
+    i++;
+    if (i >= text.length) clearInterval(interval);
+  }, speed);
+}
+
+
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
