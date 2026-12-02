@@ -1,69 +1,22 @@
-
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Moujahentin's Warehouse</title>
-    <link rel="stylesheet" href="../style.css" />
-    <script type="module" src="../script.js"></script>
-        <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-809CWYMJ2G"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-809CWYMJ2G');
-    </script>
-
-  </head>
-  <body>
-    <header>
-      <div id="scrolltop"></div>
-    </header>
-    
-   
-    
-    <div align="center">
-      <h2>Roadmap.sh projects</h2>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <div id="readme-roadmap"></div>
-    
-    <script>
-    fetch('https://raw.githubusercontent.com/moujahentin/roadmap.sh/refs/heads/main/README.md')
-      .then(response => response.text())
-      .then(text => {
-        document.getElementById('readme-roadmap').innerHTML = marked.parse(text);
-      });
-    </script>
-    </div>
-       <div align="center">
-      <h2>Personal projects</h2>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <div id="readme-personal"></div>
-    
-    <script>
-    fetch('https://raw.githubusercontent.com/moujahentin/personalProjects/refs/heads/main/README.md')
-      .then(response => response.text())
-      .then(text => {
-        document.getElementById('readme-personal').innerHTML = marked.parse(text);
-      });
-    </script>
-    </div>
-    <div align="center">
-  <h2>Commercial Projects</h2>
-
-  <div class="project-card">
-    <h3>Kleidaras Volos</h3>
-    <p>Professional website for a locksmith business based in Volos.</p>
-    <a href="https://www.kleidaras-volos.gr/" target="_blank">
-      Visit website
-    </a>
-  </div>
-</div>
-
-  </body>
-</html>
-
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Selected infrastructure, security, automation and software architecture projects."><title>Projects | Dimitrios Manos</title><link rel="stylesheet" href="../style.css"></head>
+<body><main class="page">
+  <header class="project-intro"><p class="eyebrow">Portfolio / Selected work</p><h1>Projects &amp; infrastructure</h1><p class="lead">A practical record of building, operating and improving systems, with clear distinctions between deployed work, active lab projects and architecture studies.</p></header>
+  <section aria-labelledby="icc-title"><article class="panel project-feature feature">
+    <div><p class="eyebrow">01 / Featured project</p><span class="status">Deployed in a real industrial environment</span><h2 id="icc-title">Industrial Control Center</h2><p>A self-hosted Linux control and monitoring platform supporting secure remote access, an eight-channel CCTV system, automated checks and operational visibility.</p>
+      <div class="project-facts"><div class="fact"><strong>8 channels</strong><span>Continuous CCTV recording</span></div><div class="fact"><strong>14 days</strong><span>Recording retention policy</span></div><div class="fact"><strong>Monitoring</strong><span>Server and service health</span></div></div>
+      <p>Implemented components include a Python-backed control panel, Tailscale access, MediaMTX video delivery, systemd automation, Uptime Kuma and Netdata monitoring, and scheduled Restic backups with integrity checks. Independent off-site backups and a full isolated disaster recovery test remain future work; backups currently share the same physical storage device.</p>
+      <ul class="tags"><li>Ubuntu Server</li><li>Python</li><li>Tailscale</li><li>MediaMTX</li><li>systemd</li><li>Uptime Kuma</li><li>Netdata</li><li>Restic</li><li>FFmpeg</li></ul>
+      <div class="button-row"><a class="button primary" href="https://github.com/moujahentin/industrial-control-center" target="_blank" rel="noopener noreferrer">Project documentation ↗</a><a class="button" href="https://github.com/moujahentin/industrial-control-center/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture ↗</a></div>
+    </div><figure><a href="https://raw.githubusercontent.com/moujahentin/industrial-control-center/main/screenshots/dashboard.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/moujahentin/industrial-control-center/main/screenshots/dashboard.png" alt="Sanitized Industrial Control Center dashboard screenshot" loading="lazy"></a><figcaption>Actual production interface, published with permission. Select the image to enlarge.</figcaption></figure>
+  </article></section>
+  <section class="section" aria-labelledby="technical-title"><div class="section-heading"><div><p class="eyebrow">02 / Technical portfolio</p><h2 id="technical-title">Systems, security &amp; development</h2></div></div><div class="grid">
+    <article class="card project-card"><span class="status study">Architecture case study</span><h3>Multi-Tenant SaaS Architecture</h3><p>High-level design for a platform serving organizations and public-facing websites. The case study documents shared JWT authentication, RBAC, modular services, tenant boundaries and API-driven communication; it does not include production code.</p><ul class="tags"><li>Multi-tenancy</li><li>JWT</li><li>RBAC</li><li>REST API</li></ul><a class="project-link" href="https://github.com/moujahentin/multi-tenant-saas-case-study" target="_blank" rel="noopener noreferrer">Explore the case study ↗</a></article>
+    <article class="card project-card"><span class="status lab">Active personal homelab</span><h3>Cybersecurity &amp; Linux Homelab</h3><p>Two always-on Linux machines support authorized network testing, DNS filtering, Samba, SSH hardening, monitoring, automation and encrypted off-site backup workflows. A full isolated restore rehearsal is still pending.</p><ul class="tags"><li>Ubuntu</li><li>Armbian</li><li>Kali</li><li>Nmap</li><li>Samba</li><li>Tailscale</li><li>AdGuard Home</li><li>Uptime Kuma</li><li>rclone</li></ul><a class="project-link" href="https://github.com/moujahentin/home-lab-security-testing" target="_blank" rel="noopener noreferrer">Read documented experiments ↗</a><div class="section"><figure><img src="https://raw.githubusercontent.com/moujahentin/home-lab-security-testing/main/assets/uptime-kuma-dashboard-redacted.png" alt="Redacted Uptime Kuma dashboard showing homelab monitors at the time of capture" loading="lazy"><figcaption>Sanitized monitoring evidence. Snapshot values reflect the capture window.</figcaption></figure></div></article>
+    <article class="card project-card"><span class="status lab">Ongoing lab project</span><h3>Self-Hosted AI Infrastructure</h3><p>Local LLM inference on Linux using Ollama and multiple AMD GPUs, with experiments in model quantization, GPU offloading, local APIs and hardware troubleshooting.</p><p class="muted-note">Personal lab project in progress; private infrastructure configuration is not published.</p><ul class="tags"><li>Linux</li><li>Ollama</li><li>AMD GPUs</li><li>Quantization</li><li>Local APIs</li></ul></article>
+    <article class="card project-card"><span class="status lab">Development projects</span><h3>Automation &amp; AI Bots</h3><p>Python automation, Discord bots and AI assistants integrated with APIs and deployed as Linux background services with systemd and monitoring.</p><ul class="tags"><li>Python</li><li>systemd</li><li>REST APIs</li><li>Monitoring</li></ul><a class="project-link" href="https://github.com/moujahentin/personalProjects" target="_blank" rel="noopener noreferrer">Explore public personal projects ↗</a></article>
+    <article class="card project-card"><span class="status study">Commercial website</span><h3>Kleidaras Volos</h3><p>Commercial website project for a locksmith business based in Volos.</p><ul class="tags"><li>Web development</li><li>Business website</li></ul><a class="project-link" href="https://www.kleidaras-volos.gr/" target="_blank" rel="noopener noreferrer">Visit website ↗</a></article>
+  </div></section>
+  <section class="section" aria-labelledby="archive-title"><div class="section-heading"><div><p class="eyebrow">03 / Project archive</p><h2 id="archive-title">Earlier work &amp; learning</h2><p>Previous projects and coursework remain available in the original public repositories.</p></div></div><div class="archive-list"><a class="archive-link" href="https://github.com/moujahentin/roadmap.sh" target="_blank" rel="noopener noreferrer"><strong>Roadmap.sh projects ↗</strong><span>Learning exercises and development practice.</span></a><a class="archive-link" href="https://github.com/moujahentin/personalProjects" target="_blank" rel="noopener noreferrer"><strong>Personal projects ↗</strong><span>Scripts, utilities and desktop experiments.</span></a><a class="archive-link" href="https://github.com/moujahentin?tab=repositories" target="_blank" rel="noopener noreferrer"><strong>GitHub repositories ↗</strong><span>Browse all publicly available work.</span></a></div></section>
+  <p class="section muted-note">Public case studies exclude production credentials, private network details and customer data. Security testing is performed only in owned, explicitly authorized or dedicated learning environments.</p>
+</main></body></html>

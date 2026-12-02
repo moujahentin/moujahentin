@@ -1,30 +1,8 @@
-   <header>
-      <div id="scrolltop"></div>
-  </header>
-      <link rel="stylesheet" href="../style.css" />
-    <script type="module" src="../script.js"></script>
-   <div class="filter-nav">
-      <a href="#" data-filter="all">All Semesters</a>
-      <a href="#" data-filter="1st">1st <span class="only-large-screen">Semester</span></a>
-      <a href="#" data-filter="2nd">2nd <span class="only-large-screen">Semester</span></a>
-      <a href="#" data-filter="3rd">3rd <span class="only-large-screen">Semester</span></a>
-      <a href="#" data-filter="4th">4th <span class="only-large-screen">Semester</span></a>
-     </div>
-     <div class="semesters"></div> 
-
-     <template id="lessons-card">
-        <div class="lessons-card">
-         <div class="lessons-card-text">
-           <h3></h3>
-           <small><span class="Semester">1st Semester</span> - <span class="age">2023</span></small>
-           <p class="description">Introduction to Computer Science(Theory part)</p>
-           <a href="#" class="primary-btn"><span class="name"></span> files</a>
-         </div>
-         <div class="lessons-card-photo">
-           <img src="https://media.wiley.com/product_data/coverImage300/23/04711377/0471137723.jpg" alt="CS theory book">
-         </div>
-       </div>
-       </template>
-  <p align="center">
-        <a href="#scrolltop"><button class="top">Back to top</button></a>
-      </p>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Vocational Web Design and Development coursework archive."><title>Education Archive | Dimitrios Manos</title><link rel="stylesheet" href="../style.css"></head>
+<body><main class="page" id="top"><p class="eyebrow">Learning archive / Coursework</p><h1>Education &amp; coursework</h1><p class="lead">Browse the historical course projects and exercises by semester. The original lesson records and coursework files are preserved.</p>
+  <nav class="filter-nav" aria-label="Filter coursework by semester"><button type="button" data-filter="all" aria-pressed="true">All semesters</button><button type="button" data-filter="1st" aria-pressed="false">1st semester</button><button type="button" data-filter="2nd" aria-pressed="false">2nd semester</button><button type="button" data-filter="3rd" aria-pressed="false">3rd semester</button><button type="button" data-filter="4th" aria-pressed="false">4th semester</button></nav>
+  <div class="semesters" aria-live="polite"></div>
+  <template id="lessons-card"><article class="lessons-card"><div class="lessons-card-text"><h3></h3><small><span class="Semester"></span> · <span class="age"></span></small><p class="description"></p><a href="#" class="button lesson-link"><span class="name"></span> files ↗</a></div><div class="lessons-card-photo"><img src="" alt=""></div></article></template>
+  <p><a class="back-to-top" href="#top">Back to top ↑</a></p>
+</main></body></html>

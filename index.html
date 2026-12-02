@@ -1,92 +1,60 @@
-
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="UTF-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Moujahentin's Warehouse</title>
-    <link rel="stylesheet" href="style.css" />
-    <script type="module" src="script.js"></script>
-    <!-- Google tag (gtag.js) -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dimitrios Manos — IT infrastructure, system administration, cybersecurity, automation and AI.">
+    <title>Dimitrios Manos | IT Infrastructure &amp; Cybersecurity</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-809CWYMJ2G"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-    
       gtag('config', 'G-809CWYMJ2G');
     </script>
-
   </head>
-  <body>
-    <header>
-      <div id="scrolltop"></div>
-  </header>
-    
-    <div class="hero">
-     <h1>Dimitris Manos</h1>
-     <h2>Junior Software Developer • Python • Linux • Web Basics</h2>  
-         <div class="my-info">
-
-    </div>    
-    </div>
-   
-    <nav class="dropdown">  
-      <button class="dropbtn">Menu</button>
-      <div id="myDropdown" class="dropdown-content">
-        <a href="pages/home.html"target="content-frame">Home</a>
-        <a href="pages/about.html" target="content-frame">About me</a>
-        <a href="pages/cv.html" target="content-frame">My CV</a>
-        <a href="pages/projects.html"target="content-frame">Projects</a>
-        <a href="pages/contact.html"target="content-frame">Contact</a>
-        <a href="pages/iek.html"target="content-frame">IEK</a>
-        <a href="pages/llama.html"target="content-frame">LLAMA</a>
-        <a href="https://www.linkedin.com/in/dimitrios-manos-43884a286/" target="_blank">
-        <img src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" 
-          alt="LinkedIn" 
-          width="30" 
-          height="30">
-        </a>
-      </div>
-    </nav> 
-    
-    <iframe class="content-frame" id="content-frame" name="content-frame" src="pages/home.html"></iframe>
-    
-<div class="audio-container" style="display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;">
-
-        <select onchange="radio.src=this.value;radio.play()" style="padding:4px 6px;font-size:13px;">
-
-          <option value="https://i6.streams.ovh/ic/sousvid1/stream">🎵 Sous Vide</option>
-          
-          <option value="https://radio.1055rock.gr:31056/live">🎸 105.5 Rock</option>
-
-          <option value="https://stream.radiojar.com/083wqknmsuhvv?1668103694=">🎧 Rainbow 89</option>
-
-          <option value="https://stream.rcs.revma.com/e4d84zez1duvv?_=898326">🔴 RED FM 96.3</option>
-
-          <option value="https://ice.greekstream.net/yellow">⚽ Yellow Radio 101.7</option>      
-
-          <option value="https://netradio.live24.gr/skai1003">📰 SKAI 100.3</option>
-
-          <option value="https://n17a-eu.rcs.revma.com/gkfwrhqxbfhvv?745=">🎶 DIESI 101.3</option>
-
-          <option value="https://stream.rcs.revma.com/sm9b1svehkcwv">🔥 Rock FM 96.9</option>
-
-          <option value="https://n21a-eu.rcs.revma.com/4vr91u5r4a0uv">🎤 Easy 97.2</option>
-
-          <option value="https://loveradio.live24.gr/loveradio-1000">🎼 Love Radio 97.5</option>
-
-          <option value="https://best.live24.gr/best1222">🎹 Best Radio 92.6</option>
-
-        </select>
-
-        <audio id="radio" controls style="height:30px;width:240px;">
-          <source src="https://i6.streams.ovh/ic/sousvid1/stream" type="audio/mpeg">
-        </audio>
-
-      </div>
-
-
+  <body class="portfolio-shell">
+    <header class="shell-header">
+      <a class="brand" href="pages/home.html" target="content-frame" aria-label="Dimitrios Manos — Home">
+        <span class="brand-mark" aria-hidden="true">DM</span><span>Dimitrios Manos</span>
+      </a>
+      <span class="shell-focus">IT Infrastructure <span aria-hidden="true">/</span> Security <span aria-hidden="true">/</span> Automation</span>
+    </header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="pages/home.html" target="content-frame" data-page="home" aria-current="page">Home</a>
+      <a href="pages/projects.html" target="content-frame" data-page="projects">Projects</a>
+      <a href="pages/about.html" target="content-frame" data-page="about">About</a>
+      <a href="pages/cv.html" target="content-frame" data-page="cv">CV</a>
+      <a href="pages/iek.html" target="content-frame" data-page="iek">Education</a>
+      <a href="pages/llama.html" target="content-frame" data-page="llama">AI Lab</a>
+      <a href="pages/contact.html" target="content-frame" data-page="contact">Contact</a>
+      <span class="nav-spacer"></span>
+      <a class="nav-social" href="https://github.com/moujahentin" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a class="nav-social" href="https://www.linkedin.com/in/dimitrios-manos-43884a286/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+    </nav>
+    <main class="frame-wrap" aria-label="Portfolio content">
+      <iframe class="content-frame" id="content-frame" name="content-frame" src="pages/home.html" title="Portfolio pages" loading="eager"></iframe>
+    </main>
+    <aside class="radio-dock" aria-label="Internet radio player">
+      <div class="radio-label"><span class="radio-dot" aria-hidden="true"></span><span>Personal radio</span></div>
+      <label class="visually-hidden" for="station">Choose a radio station</label>
+      <select id="station" aria-label="Choose a radio station">
+        <option value="https://i6.streams.ovh/ic/sousvid1/stream">🎵 Sous Vide</option>
+        <option value="https://radio.1055rock.gr:31056/live">🎸 105.5 Rock</option>
+        <option value="https://stream.radiojar.com/083wqknmsuhvv?1668103694=">🎧 Rainbow 89</option>
+        <option value="https://stream.rcs.revma.com/e4d84zez1duvv?_=898326">🔴 RED FM 96.3</option>
+        <option value="https://ice.greekstream.net/yellow">⚽ Yellow Radio 101.7</option>
+        <option value="https://netradio.live24.gr/skai1003">📰 SKAI 100.3</option>
+        <option value="https://n17a-eu.rcs.revma.com/gkfwrhqxbfhvv?745=">🎶 DIESI 101.3</option>
+        <option value="https://stream.rcs.revma.com/sm9b1svehkcwv">🔥 Rock FM 96.9</option>
+        <option value="https://n21a-eu.rcs.revma.com/4vr91u5r4a0uv">🎤 Easy 97.2</option>
+        <option value="https://loveradio.live24.gr/loveradio-1000">🎼 Love Radio 97.5</option>
+        <option value="https://best.live24.gr/best1222">🎹 Best Radio 92.6</option>
+      </select>
+      <audio id="radio" controls preload="none" src="https://i6.streams.ovh/ic/sousvid1/stream">Your browser does not support audio playback.</audio>
+      <span id="radio-status" class="radio-status" role="status" aria-live="polite"></span>
+    </aside>
   </body>
 </html>
