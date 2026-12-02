@@ -1,103 +1,132 @@
-# Manos Dimitrios
+# Dimitrios Manos
+
+**IT Infrastructure | System Administration | Cybersecurity | Automation | AI**
 
 ## About Me
 
-I am a self-driven technology enthusiast with a strong focus on practical problem solving, system understanding, and security-oriented thinking.
+Technology enthusiast with hands-on experience in system
+administration, infrastructure deployment, networking,
+cybersecurity, software development and automation.
 
-My background is not limited to a single domain. I have worked across development, infrastructure, and security, building and testing real systems instead of focusing only on theory.
+My approach focuses on building, securing, monitoring
+and maintaining real systems, combining practical
+experience with continuous learning.
 
-I am currently focused on offensive security and penetration testing, combining hands-on lab work with real-world system analysis.
+## Technical Skills
 
----
+### System Administration & Infrastructure
 
-## What I Do
+- Linux (Ubuntu Server, Debian, Armbian, Kali)
+- Windows and PowerShell
+- Proxmox virtualization
+- Docker and containerized services
+- systemd services and timers
+- Storage and filesystem management
+- Backup and recovery procedures
+- Uptime Kuma and Netdata monitoring
 
-- Design and analyze systems from an attacker’s perspective
-- Build and test network environments in a home lab
-- Perform traffic analysis, enumeration, and service mapping
-- Identify weaknesses in authentication, architecture, and network setups
-- Develop tools and scripts for automation and analysis
+### Networking & Cybersecurity
 
----
+- TCP/IP, DNS, SSH and HTTPS
+- Tailscale and private VPN networking
+- Nmap and network enumeration
+- SMB/Samba
+- Packet and traffic analysis
+- AdGuard Home
+- Access controls and system hardening
+- Controlled penetration testing environments
 
-## Technical Experience
+### Development & Automation
 
-### Cybersecurity / Offensive Security
-- Network scanning and enumeration
-- SMB/Samba analysis
-- MITM experiments (Bettercap)
-- Packet inspection and traffic analysis
-- DNS filtering and behavior analysis (AdGuard)
-- VPN networking and routing (Tailscale)
-- Local lab architecture and attack simulation
+- Python, Bash and PowerShell
+- Git and GitHub
+- REST APIs and FastAPI
+- PostgreSQL
+- HTML, CSS and JavaScript
+- Multi-tenant application architecture
+- Authentication and RBAC
+- Automated monitoring and deployment scripts
 
-### Development
-- Python (automation, tools, backend logic)
-- REST API concepts
-- Basic frontend (HTML, CSS, JavaScript)
-- System integration and debugging
+### AI & LLM Infrastructure
 
-### Infrastructure / Systems
-- Linux environments (Kali, Ubuntu, Armbian)
-- Docker-based setups
-- Multi-service architecture understanding
-- Network configuration and troubleshooting
+- Self-hosted LLMs with Ollama
+- Multi-GPU inference
+- Model quantization and GPU offloading
+- AI-powered assistants and bots
+- LLM API integration
+- Local AI development environments
+- Linux GPU troubleshooting
 
----
+## Featured Projects
 
-## Projects
+### Industrial Control Center
 
-### Multi-Tenant SaaS Architecture (Case Study)
-Designed and structured a multi-service SaaS platform with:
-- multi-tenant architecture
-- shared authentication (JWT)
-- role-based access control
-- separation of dashboard, API and public services
+Real-world industrial IT infrastructure deployment.
 
-Focus was on system design, integration, and security considerations.
+- Linux server administration
+- Secure remote management
+- CCTV recording infrastructure
+- Server and network monitoring
+- Automated health checks
+- Scheduled backups
+- Service isolation and access controls
 
----
+[View Project](https://github.com/moujahentin/industrial-control-center)
 
-### Network Lab & Traffic Analysis
-Built a home lab environment including:
-- attacker machine (Kali Linux)
-- internal services (Samba server)
-- monitoring node (Armbian)
-- VPN-based access (Tailscale)
+### Multi-Tenant SaaS Architecture
 
-Used for:
-- traffic inspection
-- service discovery
-- network behavior analysis
-- controlled attack simulation
+Multi-service application architecture focusing on
+authentication, tenant isolation, role-based access,
+database management and security.
 
----
+[View Project](https://github.com/moujahentin/multi-tenant-saas-case-study)
 
-### Packet Analysis & Automation
-Developed Python-based tools to:
-- capture and analyze network traffic
-- decode application-level communication
-- automate repetitive analysis tasks
+### Cybersecurity Home Lab
 
----
+Controlled environment for network security research,
+traffic analysis, enumeration and offensive security
+experimentation.
+
+[View Project](https://github.com/moujahentin/home-lab-security-testing)
+
+### Self-Hosted AI Infrastructure
+
+Local AI infrastructure using multiple AMD GPUs,
+Ollama, Linux and API-based application integration.
+
+### Automation & AI Bots
+
+Python-based applications and intelligent assistants
+with Linux service deployment, monitoring and
+automated operational workflows.
+
+## Professional Background
+
+- BA (Hons) Accounting & Finance
+- Vocational studies in Web Design and Development
+- 150 hours of cybersecurity training
+- Experience with SoftOne and Profee ERP systems
+- Six years of professional experience in recycling
+  and industrial logistics operations
 
 ## Mindset
 
-I prefer learning by building, breaking, and fixing systems.
+I believe in learning by building, breaking,
+troubleshooting and improving systems.
 
-I am particularly interested in:
-- how systems fail
-- how they can be abused
-- how architecture decisions affect security
+My interests include infrastructure reliability,
+security, automation and emerging technologies.
 
----
+## Career Interests
 
-## Current Goal
-
-To start working in offensive security / penetration testing, contributing to real-world security assessments while continuing to improve through hands-on experience.
-
----
+- System Administration
+- IT Infrastructure
+- Cybersecurity
+- DevOps and Automation
+- AI Infrastructure
+- Penetration Testing
 
 ## Contact
 
-- GitHub: https://github.com/moujahentin
+- [GitHub](https://github.com/moujahentin)
+- [LinkedIn](https://www.linkedin.com/in/dimitrios-manos-43884a286)
